@@ -1,0 +1,32 @@
+{
+  "app_name": "चैटएप",
+  "home": "होम",
+  "chat": "चैट",
+  "call": "कॉल",
+  "settings": "सेटिंग्स",
+  "language": "भाषा",
+  "select_language": "भाषा चुनें",
+  "logout": "लॉगआउट",
+  "send": "भेजें",
+  "type_message": "संदेश लिखें",
+  "new_chat": "नई चैट",
+  "new_group": "नया समूह",
+  "search": "खोजें",
+  "profile": "प्रोफ़ाइल",
+  "notifications": "सूचनाएं",
+  "dark_mode": "डार्क मोड",
+  "selected": "चयनित",
+
+  "profile_info": "व्यक्तिगत या प्रोफ़ाइल से संबंधित जानकारी।",
+  "theme": "थीम",
+  "theme_desc": "लाइट या डार्क मोड।",
+  "notification_desc": "संदेश और समूहों की सूचनाएं।",
+  "invite": "मित्र को आमंत्रित करें",
+  "invite_desc": "इस ऐप को दूसरों के साथ साझा करें।",
+
+  "no_chats_yet": "अभी कोई चैट नहीं है।",
+
+  "call's": "कॉल"
+
+
+}

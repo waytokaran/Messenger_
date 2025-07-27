@@ -1,0 +1,30 @@
+{
+  "app_name": "ChatApp",
+  "home": "Accueil",
+  "chat": "Discussion",
+  "call": "Appel",
+  "settings": "Paramètres",
+  "language": "Langue",
+  "select_language": "Choisir la langue",
+  "logout": "Se déconnecter",
+  "send": "Envoyer",
+  "type_message": "Tapez un message",
+  "new_chat": "Nouvelle discussion",
+  "new_group": "Nouveau groupe",
+  "search": "Rechercher",
+  "profile": "Profil",
+  "notifications": "Notifications",
+  "dark_mode": "Mode sombre",
+  "selected": "Sélectionné",
+
+  "profile_info": "Informations personnelles ou de profil.",
+  "theme": "Thème",
+  "theme_desc": "Mode clair ou sombre.",
+  "notification_desc": "Notifications de messages et de groupes.",
+  "invite": "Inviter un ami",
+  "invite_desc": "Partagez cette application avec d'autres.",
+
+  "no_chats_yet": "Aucune discussion pour le moment.",
+
+  "call's": "Appel de"
+}
